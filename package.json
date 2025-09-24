@@ -1,0 +1,25 @@
+{
+  "name": "travelhelperday1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/community": "^0.3.56",
+    "@langchain/core": "^0.3.77",
+    "@langchain/google-genai": "^0.2.18",
+    "@langchain/openai": "^0.6.13",
+    "@types/node": "^24.5.2",
+    "bottleneck": "^2.19.5",
+    "dotenv": "^17.2.2",
+    "langchain": "^0.3.34",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
